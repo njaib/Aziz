@@ -1,0 +1,7 @@
+
+pyTelegramBotAPI
+feedparser
+deep-translator
+pycountry
+flag
+flask
